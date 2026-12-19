@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="pt-br" data-bs-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Conheça as nove cidades da Baixada Santista, suas praias, histórias e atrações." />
+<title>Baixada Santista</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="style-baixada.css" rel="stylesheet">
+</head>
+<body>
+<header class="sticky-top" data-bs-theme="dark">
+      <div class="collapse bg-dark border-bottom border-secondary border-opacity-25" id="painel-informacoes">
+        <div class="container py-4">
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <h5 class="text-white fw-semibold mb-2">Sobre este guia</h5>
+              <p class="text-light opacity-75 small mb-0" style="max-width: 62ch;">
+A Baixada Santista é formada por nove cidades, cada uma com sua história, suas praias e seu jeito de viver. Aqui você encontra um pouco sobre os lugares e as atrações da região.
+              </p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <h6 class="text-white fw-semibold mb-2">Seções do portal</h6>
+              <ul class="list-unstyled small mb-0">
+                <li class="mb-1"><a href="#secao-cidades" class="text-light opacity-75 text-decoration-none">Municípios</a></li>
+                <li class="mb-1"><a href="#secao-atracoes" class="text-light opacity-75 text-decoration-none">Atrações em destaque</a></li>
+                <li class="mb-1"><a href="#secao-sobre" class="text-light opacity-75 text-decoration-none">História e geografia</a></li>
+              </ul>
+            </div>
+            <div class="col-lg-2 col-md-6">
+              <h6 class="text-white fw-semibold mb-2">Contato</h6>
+              <ul class="list-unstyled small mb-0">
+                <li class="mb-1"><a href="mailto:contato@baixadasantista.sp.gov.br" class="text-light opacity-75 text-decoration-none">E-mail institucional</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Navegação Principal">
+        <div class="container">
+          <a href="index.html" class="navbar-brand">
+Baixada Santista
+          </a>
+          <div class="d-flex align-items-center gap-2 d-lg-none">
+            <button
+class="navbar-toggler border-0"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#links-menu"
+aria-controls="links-menu"
+aria-expanded="false"
+aria-label="Alternar navegação"
+>
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <button
+class="btn btn-sm btn-outline-light"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#painel-informacoes"
+aria-controls="painel-informacoes"
+aria-expanded="false"
+aria-label="Mais informações"
+>
+Sobre
+            </button>
+          </div>
+          <div class="collapse navbar-collapse justify-content-end" id="links-menu">
+            <ul class="navbar-nav align-items-lg-center gap-lg-1 my-2 my-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Início</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#secao-cidades">Municípios</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#secao-atracoes">Atrações</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#secao-sobre">Sobre a região</a>
+              </li>
+              <li class="nav-item ms-lg-2 d-none d-lg-block">
+                <button
+class="btn btn-sm btn-outline-light"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#painel-informacoes"
+aria-controls="painel-informacoes"
+aria-expanded="false"
+aria-label="Abrir painel de informações"
+>
+Informações
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+<main>
+<section class="destaque text-center" aria-labelledby="titulo-destaque">
+<div class="container">
+<div class="row justify-content-center">
+<div class="col-lg-9 col-xl-8">
+<h1 id="titulo-destaque" class="titulo-destaque">
+Baixada Santista
+</h1>
+<p class="texto-destaque">
+Nove cidades, muitas histórias e um litoral que vai das praias urbanas às trilhas da Serra do Mar.
+</p>
+<div class="d-flex flex-wrap justify-content-center gap-2">
+<a href="#secao-cidades" class="btn btn-light">
+Explorar municípios
+</a>
+<a href="#secao-sobre" class="btn btn-outline-light">
+Conhecer a região
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="secao-cidades" class="py-5" aria-labelledby="titulo-cidades">
+<div class="container py-4">
+<div class="text-center cabecalho-secao">
+<h2 id="titulo-cidades" class="titulo-secao">Municípios da Baixada</h2>
+<p class="descricao-secao">
+Um pouco sobre cada cidade, com lugares para conhecer e histórias que fazem parte da região.
+</p>
+</div>
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+<div class="col">
+<article class="cartao-cidade">
+<div class="imagem-cidade-container">
+<img
+src="imagens/santos.jpg"
+class="card-img-top"
+alt="Vista panorâmica da orla e praia de Santos"
+loading="lazy"
+/>
+<span class="selo-cidade">Capital Regional</span>
+</div>
+<div class="card-body">
+<div class="cabecalho-cidade">
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Bandeira_de_Santos_%28S%C3%A3o_Paulo%29.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
+alt="Bandeira de Santos"
+class="bandeira-cidade"
+loading="lazy"
+>
+<div>
+<h3 class="titulo-cidade">Santos</h3>
+<span class="info-cidade">População: ~430 mil hab.</span>
+</div>
+</div>
+<p class="descricao-cidade">
+Santos tem sete quilômetros de jardins na orla, bondinho no Centro Histórico, Museu do Café e um dos maiores portos da América Latina.
+</p>
+<a href="santos-2.0.html" class="link-cidade">Conhecer Santos</a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="cartao-cidade">
+<div class="imagem-cidade-container">
+<img
+src="imagens/saovicente.jpg"
+class="card-img-top"
+alt="Orla da praia do Itararé e Ilha Porchat em São Vicente"
+loading="lazy"
+/>
+<span class="selo-cidade">Cidade Mais Antiga</span>
+</div>
+<div class="card-body">
+<div class="cabecalho-cidade">
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2LTBOkZ9pFDP3k16FJOAZNoZXKMuCASIxRQ_GyXqdA&s=10"
+alt="Bandeira de São Vicente"
+class="bandeira-cidade"
+loading="lazy"
+>
+<div>
+<h3 class="titulo-cidade">São Vicente</h3>
+<span class="info-cidade">População: ~370 mil hab.</span>
+</div>
+</div>
+<p class="descricao-cidade">
+Em São Vicente ficam a Ponte Pênsil, o teleférico do Morro do Voturuá, a Ilha Porchat e praias voltadas para o mar aberto.
+</p>
+<a href="sv.html" class="link-cidade">Conhecer São Vicente</a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="cartao-cidade">
+<div class="imagem-cidade-container">
+<img
+src="imagens/cubatao.jpg"
+class="card-img-top"
+alt="Paisagem natural e montanhosa da Serra do Mar em Cubatão"
+loading="lazy"
+/>
+<span class="selo-cidade">Serra do Mar</span>
+</div>
+<div class="card-body">
+<div class="cabecalho-cidade">
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuc-NvBnjC12XRAuKQ9GGaz8Tg0iYiD55Yk6mAjsdcPA&s=10"
+alt="Bandeira de Cubatão"
+class="bandeira-cidade"
+loading="lazy"
+>
+<div>
+<h3 class="titulo-cidade">Cubatão</h3>
+<span class="info-cidade">População: ~130 mil hab.</span>
+</div>
+</div>
+<p class="descricao-cidade">
+Cercada pela Serra do Mar, Cubatão tem trilhas, o Jardim Botânico e uma história importante de recuperação ambiental.
+</p>
+<a href="cub.html" class="link-cidade">Conhecer Cubatão</a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="cartao-cidade">
+<div class="imagem-cidade-container">
+<img
+src="imagens/guaruja.jpg"
+class="card-img-top"
+alt="Praia de águas claras e areia branca em Guarujá"
+loading="lazy"
+/>
+<span class="selo-cidade">Pérola do Atlântico</span>
+</div>
+<div class="card-body">
+<div class="cabecalho-cidade">
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWCJ3LNMfuyFTZ1R88riMEVEQ_srXic-wkmdSIqSYPQw&s=10"
+alt="Bandeira de Guarujá"
+class="bandeira-cidade"
+loading="lazy"
+>
+<div>
+<h3 class="titulo-cidade">Guarujá</h3>
+<span class="info-cidade">População: ~320 mil hab.</span>
+</div>
+</div>
+<p class="descricao-cidade">
+Guarujá tem praias conhecidas como Pitangueiras e Enseada, a Praia do Tombo, certificada com a Bandeira Azul, e fortalezas do século XVI.
+</p>
+<a href="guaraja.html" class="link-cidade">Conhecer Guarujá</a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="cartao-cidade">
+<div class="imagem-cidade-container">
+<img
+src="imagens/mongagua.jpg"
+class="card-img-top"
+alt="Plataforma Marítima de Pesca avançando no mar de Mongaguá"
+loading="lazy"
+/>
+<span class="selo-cidade">Litoral Sul</span>
+</div>
+<div class="card-body">
+<div class="cabecalho-cidade">
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9vHJqFV5RKZ3mwlvJhUkDS_jqahfjJlDxQYM6wkzy2g&s"
+alt="Bandeira de Mongaguá"
+class="bandeira-cidade"
+loading="lazy"
+>
+<div>
+<h3 class="titulo-cidade">Mongaguá</h3>
+<span class="info-cidade">População: ~55 mil hab.</span>
+</div>
+</div>
+<p class="descricao-cidade">
+A plataforma de pesca avança mais de 400 metros mar adentro. No Poço das Antas, há cachoeiras e trilhas em meio à Mata Atlântica.
+</p>
+<a href="mon.html" class="link-cidade">Conhecer Mongaguá</a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="cartao-cidade">
+<div class="imagem-cidade-container">
+<img
+src="imagens/itanhaem.jpg"
+class="card-img-top"
+alt="Praia dos Sonhos e Cama de Anchieta em Itanhaém"
+loading="lazy"
+/>
+<span class="selo-cidade">2ª Cidade do Brasil</span>
+</div>
+<div class="card-body">
+<div class="cabecalho-cidade">
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Bandeira_Itanhaem.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
+alt="Bandeira de Itanhaém"
+class="bandeira-cidade"
+loading="lazy"
+>
+<div>
+<h3 class="titulo-cidade">Itanhaém</h3>
+<span class="info-cidade">População: ~100 mil hab.</span>
+</div>
+</div>
+<p class="descricao-cidade">
+Itanhaém é uma das cidades mais antigas do país. Entre seus lugares conhecidos estão a Cama de Anchieta, o convento e os rios da região.
+</p>
+<a href="intha.html" class="link-cidade">Conhecer Itanhaém</a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="cartao-cidade">
+<div class="imagem-cidade-container">
+<img
+src="imagens/praiagrande.jpg"
+class="card-img-top"
+alt="Extensa ciclovia e calçadão beira-mar de Praia Grande com coqueiros"
+loading="lazy"
+/>
+<span class="selo-cidade">22 km de Orla</span>
+</div>
+<div class="card-body">
+<div class="cabecalho-cidade">
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/7/77/Bandeira_Praia_Grande.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
+alt="Bandeira de Praia Grande"
+class="bandeira-cidade"
+loading="lazy"
+>
+<div>
+<h3 class="titulo-cidade">Praia Grande</h3>
+<span class="info-cidade">População: ~330 mil hab.</span>
+</div>
+</div>
+<p class="descricao-cidade">
+São 22 quilômetros de orla, com ciclovia, quiosques e o Forte de Itaipu, construído no início do século XX.
+</p>
+<a href="pg.html" class="link-cidade">Conhecer Praia Grande</a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="cartao-cidade">
+<div class="imagem-cidade-container">
+<img
+src="imagens/bertioga.jpg"
+class="card-img-top"
+alt="Canal e orla arborizada de Bertioga com águas calmas"
+loading="lazy"
+/>
+<span class="selo-cidade">Litoral Norte</span>
+</div>
+<div class="card-body">
+<div class="cabecalho-cidade">
+<img
+src="https://www.bertioga.sp.gov.br/wp/wp-content/uploads/2022/10/bandeira-de-bertioga.png"
+alt="Bandeira de Bertioga"
+class="bandeira-cidade"
+loading="lazy"
+>
+<div>
+<h3 class="titulo-cidade">Bertioga</h3>
+<span class="info-cidade">População: ~65 mil hab.</span>
+</div>
+</div>
+<p class="descricao-cidade">
+Bertioga abriga o Forte de São João, fundado em 1532, as praias da Riviera de São Lourenço e rios cercados de natureza.
+</p>
+<a href="ber.html" class="link-cidade">Conhecer Bertioga</a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="cartao-cidade">
+<div class="imagem-cidade-container">
+<img
+src="imagens/peruibe.jpg"
+class="card-img-top"
+alt="Praias limpas e montanhas ao fundo na orla de Peruíbe"
+loading="lazy"
+/>
+<span class="selo-cidade">Santuário Ecológico</span>
+</div>
+<div class="card-body">
+<div class="cabecalho-cidade">
+<img
+src="https://www.peruibe.sp.gov.br/portal/wp-content/uploads/2013/11/bandeira_de_peruibe.jpg"
+alt="Bandeira de Peruíbe"
+class="bandeira-cidade"
+loading="lazy"
+>
+<div>
+<h3 class="titulo-cidade">Peruíbe</h3>
+<span class="info-cidade">População: ~70 mil hab.</span>
+</div>
+</div>
+<p class="descricao-cidade">
+Em Peruíbe ficam a Estação Ecológica Juréia-Itatins, as Ruínas do Abarebebê e o centro de termalismo conhecido pela lama negra.
+</p>
+<a href="peruibe.html" class="link-cidade">Conhecer Peruíbe</a>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<section id="secao-atracoes" class="py-5 bg-white border-top border-bottom" aria-labelledby="titulo-atracoes">
+<div class="container py-4">
+<div class="text-center cabecalho-secao">
+<h2 id="titulo-atracoes" class="titulo-secao">Atrações em Destaque</h2>
+<p class="descricao-secao">
+Alguns lugares da região que valem a visita, de praias e mirantes a construções históricas.
+</p>
+</div>
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+<div class="col">
+<div class="cartao-atracao">
+<img
+src="imagens/santos.jpg"
+alt="Jardim da orla de Santos com flores e palmeiras"
+class="imagem-atracao"
+loading="lazy"
+/>
+<div class="card-body">
+<div class="local-atracao">Santos</div>
+<h3 class="titulo-atracao">Maior Jardim de Orla do Mundo</h3>
+<p class="descricao-atracao">
+Os jardins acompanham cerca de 7 km da orla e reúnem dezenas de espécies de flores e mais de 1.700 árvores.
+</p>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="cartao-atracao">
+<img
+src="imagens/saovicente.jpg"
+alt="Ilha Porchat e Teleférico de São Vicente"
+class="imagem-atracao"
+loading="lazy"
+/>
+<div class="card-body">
+<div class="local-atracao">São Vicente</div>
+<h3 class="titulo-atracao">Mirante Niemeyer e Teleférico</h3>
+<p class="descricao-atracao">
+Do Morro do Voturuá dá para ver a baía. Na Ilha Porchat fica o Monumento dos 500 Anos, projetado por Oscar Niemeyer.
+</p>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="cartao-atracao">
+<img
+src="imagens/guaruja.jpg"
+alt="Praias cristalinas do Guarujá com faixa de areia larga"
+class="imagem-atracao"
+loading="lazy"
+/>
+<div class="card-body">
+<div class="local-atracao">Guarujá</div>
+<h3 class="titulo-atracao">Praia do Tombo e Fortaleza da Barra</h3>
+<p class="descricao-atracao">
+A Praia do Tombo recebe a certificação Bandeira Azul. Perto dali fica a Fortaleza de Santo Amaro, construída em 1584.
+</p>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="cartao-atracao">
+<img
+src="imagens/bertioga.jpg"
+alt="Forte de São João em Bertioga às margens do canal"
+class="imagem-atracao"
+loading="lazy"
+/>
+<div class="card-body">
+<div class="local-atracao">Bertioga</div>
+<h3 class="titulo-atracao">Forte de São João (1532)</h3>
+<p class="descricao-atracao">
+Às margens do canal e ao lado do Parque dos Tupiniquins, o Forte de São João começou a ser construído em 1532.
+</p>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="cartao-atracao">
+<img
+src="imagens/itanhaem.jpg"
+alt="Passarela rochosa da Cama de Anchieta em Itanhaém"
+class="imagem-atracao"
+loading="lazy"
+/>
+<div class="card-body">
+<div class="local-atracao">Itanhaém</div>
+<h3 class="titulo-atracao">Cama de Anchieta e Passarela</h3>
+<p class="descricao-atracao">
+A Cama de Anchieta é uma formação rochosa junto ao mar, ligada à orla por uma passarela de madeira.
+</p>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="cartao-atracao">
+<img
+src="imagens/peruibe.jpg"
+alt="Natureza exuberante da Juréia-Itatins em Peruíbe"
+class="imagem-atracao"
+loading="lazy"
+/>
+<div class="card-body">
+<div class="local-atracao">Peruíbe</div>
+<h3 class="titulo-atracao">Estação Ecológica Juréia-Itatins</h3>
+<p class="descricao-atracao">
+A estação protege trechos de Mata Atlântica, restingas, cachoeiras e praias de acesso mais restrito.
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+      <section id="secao-sobre" class="secao-sobre" aria-labelledby="titulo-sobre">
+        <div class="container">
+          <div class="text-center cabecalho-secao">
+            <h2 id="titulo-sobre" class="titulo-secao">Sobre a Região</h2>
+            <p class="descricao-secao">
+Um resumo da história, da paisagem e dos costumes que fazem parte da Baixada Santista.
+            </p>
+          </div>
+          <div class="row g-4 justify-content-center">
+            <div class="col-lg-4 col-md-6">
+              <div class="coluna-sobre">
+                <h3>História & Povoamento</h3>
+                <p>
+São Vicente foi fundada em 1532 por Martim Afonso de Sousa. Mais tarde, a ferrovia e o porto de Santos ajudaram a levar o café do interior paulista para outros países. Essa história ainda aparece nos prédios e nas ruas da região.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="coluna-sobre">
+                <h3>Geografia & Ecossistema</h3>
+                <p>
+Entre a Serra do Mar e o Atlântico, a região tem manguezais, ilhas, costões e praias de diferentes tipos. A Mata Atlântica chega perto das cidades e também acompanha os rios e as encostas.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="coluna-sobre">
+                <h3>Cultura & Modo de Vida</h3>
+                <p>
+A vida caiçara está presente na pesca, nas festas locais e na comida feita com peixes e frutos do mar. Na região, essas tradições dividem espaço com universidades, turismo e a atividade do porto de Santos.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <h5>Portal Baixada Santista</h5>
+            <p class="small mb-3" style="max-width: 45ch; color: #94a3b8;">
+Este site reúne informações sobre a história, a natureza e os lugares para conhecer nas nove cidades da Baixada Santista.
+            </p>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h6>Navegação</h6>
+            <ul class="list-unstyled small">
+              <li class="mb-2"><a href="index.html">Início</a></li>
+              <li class="mb-2"><a href="#secao-cidades">Municípios</a></li>
+              <li class="mb-2"><a href="#secao-atracoes">Atrações</a></li>
+              <li class="mb-2"><a href="#secao-sobre">História & Geografia</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h6>Municípios</h6>
+            <div class="row small">
+              <div class="col-6">
+                <ul class="list-unstyled">
+                  <li class="mb-2"><a href="santos-2.0.html">Santos</a></li>
+                  <li class="mb-2"><a href="sv.html">São Vicente</a></li>
+                  <li class="mb-2"><a href="guaraja.html">Guarujá</a></li>
+                  <li class="mb-2"><a href="pg.html">Praia Grande</a></li>
+                  <li class="mb-2"><a href="cub.html">Cubatão</a></li>
+                </ul>
+              </div>
+              <div class="col-6">
+                <ul class="list-unstyled">
+                  <li class="mb-2"><a href="ber.html">Bertioga</a></li>
+                  <li class="mb-2"><a href="intha.html">Itanhaém</a></li>
+                  <li class="mb-2"><a href="mon.html">Mongaguá</a></li>
+                  <li class="mb-2"><a href="peruibe.html">Peruíbe</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h6>Fontes & Referências</h6>
+            <ul class="list-unstyled small">
+              <li class="mb-2 text-secondary">Documentação histórica: Instituto Histórico e Geográfico de Santos.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="rodape-inferior d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+          <p class="mb-0 text-muted small">
+          </p>
+          <div>
+            <a href="#" class="btn btn-sm btn-outline-light" aria-label="Voltar ao início da página">
+Voltar ao topo &uarr;
+            </a>
+          </div>
+        </div>
+        <div class="text-center mt-3">
+          <p class="mb-0 small" style="color: #64748b;">Feito por: Enzo, Lucas Soares, Nathan e Rafaela.</p>
+        </div>
+      </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
